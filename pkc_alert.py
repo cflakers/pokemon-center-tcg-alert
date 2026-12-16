@@ -47,7 +47,8 @@ DEFAULTS = {
     "mention": "@everyone",
     "check_every_minutes": 10,
     "region": "us",
-    "tcg_words": ["pokemon-tcg", "trading-card", "booster", "elite-trainer-box"],
+    # Only these product types: Elite Trainer Boxes, booster (display) boxes, booster bundles
+    "tcg_words": ["elite-trainer-box", "booster-display-box", "booster-box", "booster-bundle"],
 }
 
 
